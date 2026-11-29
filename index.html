@@ -1,0 +1,881 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#74b9e6">
+<script>document.documentElement.classList.add("js")</script>
+<title>Disfunzione erettile a Roma | Dott. Attilio Guerani</title>
+<meta name="description" content="Il Dott. Attilio Guerani, urologo e andrologo a Roma, valuta la disfunzione erettile e, quando indicata, la terapia con onde d'urto a bassa intensità. Prenota una visita riservata.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600&family=JetBrains+Mono:wght@500&family=Outfit:wght@340;460;580&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Physician",
+  "name": "Attilio Guerani",
+  "medicalSpecialty": ["Urology", "Andrology"],
+  "address": [
+    {
+      "@type": "PostalAddress",
+      "streetAddress": "Via Luigi Bodio 58",
+      "addressLocality": "Roma",
+      "addressCountry": "IT"
+    },
+    {
+      "@type": "PostalAddress",
+      "streetAddress": "Via Domenico Panaroli 52",
+      "addressLocality": "Roma",
+      "addressCountry": "IT"
+    }
+  ],
+  "telephone": "+39063614941"
+}
+</script>
+<style>
+  :root {
+    --bg: #74b9e6;
+    --bg-2: #ffffff;
+    --ink: #0b2140;
+    --muted: #24405f;
+    --cyan: #3fb4e6;
+    --accent: #145f9e;
+    --cyan-2: #2a7fd0;
+    --violet: #0f3f7a;
+    --glass: rgba(255, 255, 255, .65);
+    --glass-2: rgba(255, 255, 255, .85);
+    --line: rgba(15, 45, 80, .12);
+    --line-2: rgba(63, 180, 230, .45);
+    --glow: 0 0 0 1px rgba(63, 180, 230, .25), 0 10px 40px -10px rgba(63, 180, 230, .35);
+    --grad: linear-gradient(110deg, var(--cyan) 0%, var(--cyan-2) 45%, var(--violet) 100%);
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    color: var(--ink);
+    background: var(--bg);
+    font-family: Outfit, "Segoe UI", sans-serif;
+    font-weight: 340;
+    line-height: 1.65;
+    font-size: 17px;
+    overflow-x: hidden;
+  }
+  /* background grid + aurora */
+  body::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    z-index: -2;
+    background:
+      radial-gradient(800px 500px at 85% -5%, rgba(120, 190, 235, .35), transparent 60%),
+      radial-gradient(700px 500px at -10% 30%, rgba(160, 215, 245, .40), transparent 60%),
+      radial-gradient(600px 400px at 60% 110%, rgba(60, 130, 200, .25), transparent 60%),
+      var(--bg);
+  }
+  body::after {
+    content: "";
+    position: fixed;
+    inset: 0;
+    z-index: -1;
+    pointer-events: none;
+    background-image:
+      linear-gradient(rgba(15, 45, 80, .06) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(15, 45, 80, .06) 1px, transparent 1px);
+    background-size: 56px 56px;
+    mask-image: radial-gradient(ellipse at 50% 0%, #000 20%, transparent 75%);
+    -webkit-mask-image: radial-gradient(ellipse at 50% 0%, #000 20%, transparent 75%);
+  }
+  ::selection { background: rgba(63, 180, 230, .25); color: #0a1d38; }
+  img, iframe { max-width: 100%; }
+  a { color: inherit; }
+  .wrap { width: min(1120px, calc(100% - 40px)); margin: 0 auto; }
+  .eyebrow {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    font-family: "JetBrains Mono", ui-monospace, monospace;
+    letter-spacing: .18em;
+    text-transform: uppercase;
+    font-size: .72rem;
+    font-weight: 500;
+    color: var(--accent);
+    margin: 0 0 14px;
+  }
+  .eyebrow::before {
+    content: "";
+    width: 22px;
+    height: 1px;
+    background: var(--grad);
+    box-shadow: 0 0 8px var(--cyan);
+  }
+  h1, h2, h3 { font-family: "Space Grotesk", "Segoe UI", sans-serif; font-weight: 500; line-height: 1.1; letter-spacing: -.025em; color: #0a1d38; }
+  h1 { font-size: clamp(2.4rem, 5vw, 4.2rem); margin: 0 0 20px; }
+  h2 { font-size: clamp(2rem, 3.4vw, 3rem); margin: 0 0 14px; }
+  h3 { font-size: 1.3rem; margin: 0 0 8px; }
+  p { margin: 0 0 14px; }
+  .muted { color: var(--muted); }
+  .grad-text {
+    background: var(--grad);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+  }
+
+  header {
+    position: sticky;
+    top: 0;
+    z-index: 20;
+    background: rgba(255, 255, 255, .72);
+    backdrop-filter: blur(18px) saturate(140%);
+    -webkit-backdrop-filter: blur(18px) saturate(140%);
+    border-bottom: 1px solid var(--line);
+  }
+  header::after {
+    content: "";
+    position: absolute;
+    left: 0; right: 0; bottom: -1px;
+    height: 1px;
+    background: linear-gradient(90deg, transparent, var(--cyan), var(--violet), transparent);
+    opacity: .55;
+  }
+  .bar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    min-height: 74px;
+    gap: 16px;
+  }
+  .brand { text-decoration: none; display: flex; align-items: center; gap: 12px; }
+  .brand::before {
+    content: "";
+    width: 34px; height: 34px;
+    border-radius: 10px;
+    background:
+      radial-gradient(circle at 50% 50%, var(--cyan) 0 3px, transparent 4px),
+      radial-gradient(circle at 50% 50%, transparent 0 8px, rgba(63, 180, 230,.7) 9px, transparent 10px),
+      radial-gradient(circle at 50% 50%, transparent 0 13px, rgba(15, 63, 122,.6) 14px, transparent 15px),
+      #fff;
+    border: 1px solid var(--line);
+    box-shadow: 0 0 18px -4px rgba(63, 180, 230,.6);
+    flex: none;
+  }
+  .brand strong { display: block; font-family: "Space Grotesk", sans-serif; font-size: 1.08rem; font-weight: 600; letter-spacing: -.01em; }
+  .brand span { display: block; color: var(--muted); font-size: .78rem; margin-top: -2px; font-family: "JetBrains Mono", monospace; letter-spacing: .04em; }
+  nav { display: flex; align-items: center; gap: 24px; }
+  nav a { text-decoration: none; font-size: .93rem; color: #1d3556; transition: color .2s; }
+  nav a:not(.btn):hover { color: var(--accent); text-shadow: 0 0 12px rgba(63, 180, 230,.6); }
+  .nav-toggle {
+    display: none;
+    border: 1px solid var(--line);
+    background: var(--glass);
+    border-radius: 999px;
+    padding: 8px 16px;
+    font: inherit;
+    color: var(--ink);
+  }
+
+  .btn {
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    text-decoration: none;
+    border-radius: 999px;
+    padding: 13px 24px;
+    font-weight: 580;
+    border: 1px solid transparent;
+    cursor: pointer;
+    font-family: inherit;
+    font-size: 1rem;
+    transition: transform .2s, box-shadow .25s, border-color .25s, background .25s;
+  }
+  .btn-primary {
+    background: linear-gradient(110deg, #1a86c9 0%, #155fa8 50%, #0f3f7a 100%);
+    color: #fff;
+    box-shadow: 0 0 0 1px rgba(255,255,255,.15) inset, 0 8px 30px -8px rgba(63, 180, 230, .7);
+  }
+  .btn-primary:hover { transform: translateY(-1px); box-shadow: 0 0 0 1px rgba(255,255,255,.25) inset, 0 12px 40px -6px rgba(15, 63, 122, .8); }
+  nav .btn-primary { padding: 10px 18px; font-size: .9rem; color: #fff; }
+  .btn-ghost { background: var(--glass); color: var(--ink); border-color: var(--line-2); backdrop-filter: blur(8px); }
+  .btn-ghost:hover { border-color: var(--accent); box-shadow: var(--glow); }
+  .btn:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-visible, a:focus-visible {
+    outline: 2px solid var(--cyan);
+    outline-offset: 3px;
+  }
+
+  .hero {
+    position: relative;
+    padding: 72px 0 56px;
+    overflow: hidden;
+  }
+  .rings {
+    position: absolute;
+    right: -12%;
+    top: 50%;
+    width: 900px;
+    height: 900px;
+    transform: translateY(-50%);
+    pointer-events: none;
+    z-index: 0;
+  }
+  .rings span {
+    position: absolute;
+    inset: 0;
+    margin: auto;
+    border-radius: 50%;
+    border: 1px solid rgba(63, 180, 230, .55);
+    width: 120px; height: 120px;
+    opacity: 0;
+    animation: wave 7s linear infinite;
+  }
+  .rings span:nth-child(2) { animation-delay: 1.75s; border-color: rgba(140, 205, 240, .5); }
+  .rings span:nth-child(3) { animation-delay: 3.5s; border-color: rgba(15, 63, 122, .5); }
+  .rings span:nth-child(4) { animation-delay: 5.25s; }
+  @keyframes wave {
+    0%   { transform: scale(.3); opacity: 0; }
+    10%  { opacity: .9; }
+    100% { transform: scale(7); opacity: 0; }
+  }
+  .hero-grid {
+    position: relative;
+    z-index: 1;
+    display: grid;
+    grid-template-columns: 1.05fr .95fr;
+    gap: 52px;
+    align-items: center;
+  }
+  .lede { font-size: 1.15rem; color: #1f3a5a; max-width: 38rem; }
+  .doctor {
+    display: flex;
+    align-items: center;
+    gap: 22px;
+    margin: 28px 0 8px;
+  }
+  .doctor img {
+    width: 170px;
+    height: 170px;
+    flex: none;
+    border-radius: 50%;
+    object-fit: cover;
+    object-position: center 30%;
+    border: 3px solid #fff;
+    box-shadow: 0 0 0 2px var(--cyan), 0 14px 30px -12px rgba(8, 30, 60, .45);
+    background: #e6f3fb;
+  }
+  .doctor strong { display: block; font-size: 1.25rem; color: var(--ink); }
+  .doctor span { font-size: .9rem; color: var(--muted); }
+  .actions { display: flex; flex-wrap: wrap; gap: 12px; margin: 28px 0 20px; }
+  .fine {
+    font-size: .86rem;
+    color: var(--muted);
+    max-width: 36rem;
+    padding-left: 14px;
+    border-left: 1px solid var(--line-2);
+  }
+  .video-card {
+    position: relative;
+    margin: 0;
+    background: linear-gradient(160deg, rgba(255,255,255,.95), rgba(255,255,255,.7));
+    border: 1px solid var(--line);
+    border-radius: 22px;
+    padding: 12px;
+    backdrop-filter: blur(14px);
+    box-shadow: 0 30px 70px -24px rgba(8, 30, 60, .28), 0 0 60px -20px rgba(63, 180, 230, .45);
+  }
+  .video-card::before, .video-card::after {
+    content: "";
+    position: absolute;
+    width: 26px; height: 26px;
+    border: 2px solid var(--cyan);
+    filter: drop-shadow(0 0 6px var(--cyan));
+  }
+  .video-card::before { top: -7px; left: -7px; border-right: 0; border-bottom: 0; border-radius: 10px 0 0 0; }
+  .video-card::after { bottom: -7px; right: -7px; border-left: 0; border-top: 0; border-radius: 0 0 10px 0; border-color: var(--violet); filter: drop-shadow(0 0 6px var(--violet)); }
+  .video-frame {
+    position: relative;
+    padding-top: 56.25%;
+    border-radius: 14px;
+    overflow: hidden;
+    background: #02050a;
+  }
+  .video-frame iframe {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    border: 0;
+  }
+  .video-card figcaption {
+    color: var(--muted);
+    font-size: .84rem;
+    padding: 12px 8px 6px;
+  }
+  .video-card a { color: var(--accent); }
+
+  .trust {
+    position: relative;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    width: min(1120px, calc(100% - 40px));
+    margin: 0 auto;
+    border: 1px solid var(--line);
+    border-radius: 20px;
+    background: var(--glass);
+    backdrop-filter: blur(12px);
+    overflow: hidden;
+  }
+  .trust div { padding: 24px 22px; border-right: 1px solid var(--line); transition: background .3s; }
+  .trust div:hover { background: rgba(63, 180, 230, .05); }
+  .trust div:last-child { border-right: 0; }
+  .trust strong {
+    display: block;
+    font-family: "JetBrains Mono", monospace;
+    font-size: 1.6rem;
+    font-weight: 500;
+    background: var(--grad);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+    margin-bottom: 4px;
+  }
+  .trust span { color: var(--muted); font-size: .9rem; }
+
+  section { padding: 96px 0; position: relative; }
+  .section-head { max-width: 680px; margin-bottom: 40px; }
+  .split { display: grid; grid-template-columns: .9fr 1.1fr; gap: 52px; align-items: start; }
+  .panel, .card, .when article {
+    position: relative;
+    box-shadow: 0 10px 30px -18px rgba(8, 30, 60, .25);
+    background: linear-gradient(160deg, rgba(255,255,255,.92), rgba(255,255,255,.65));
+    border: 1px solid var(--line);
+    border-radius: 20px;
+    padding: 28px;
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    transition: border-color .3s, box-shadow .3s, transform .3s;
+  }
+  .card:hover, .when article:hover, .place:hover {
+    border-color: var(--line-2);
+    box-shadow: var(--glow);
+    transform: translateY(-3px);
+  }
+  .card::before, .when article::before, .panel::before {
+    content: "";
+    position: absolute;
+    top: 0; left: 24px; right: 24px;
+    height: 1px;
+    background: linear-gradient(90deg, transparent, rgba(63, 180, 230,.6), transparent);
+  }
+  .facts { list-style: none; padding: 0; margin: 20px 0 0; }
+  .facts li {
+    position: relative;
+    padding: 13px 0 13px 20px;
+    border-top: 1px solid var(--line);
+    color: #3a5470;
+  }
+  .facts li::before {
+    content: "";
+    position: absolute;
+    left: 0; top: 22px;
+    width: 7px; height: 7px;
+    border-radius: 50%;
+    background: var(--cyan);
+    box-shadow: 0 0 10px var(--cyan);
+  }
+  .facts b { display: block; font-weight: 580; color: #0a1d38; }
+
+  .cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+  .card { min-height: 190px; }
+  .card p, .when article p, .panel p { color: #3a5470; }
+  .num {
+    font-family: "JetBrains Mono", monospace;
+    font-size: .95rem;
+    display: inline-block;
+    padding: 4px 10px;
+    margin-bottom: 18px;
+    border-radius: 8px;
+    border: 1px solid var(--line-2);
+    color: var(--accent);
+    background: rgba(63, 180, 230, .06);
+    box-shadow: 0 0 16px -6px var(--cyan);
+  }
+  .when {
+    background: linear-gradient(180deg, transparent, rgba(140, 205, 240, .05) 30%, rgba(15, 63, 122, .05) 70%, transparent);
+  }
+  .when-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
+
+  .therapy {
+    background:
+      radial-gradient(700px 360px at 15% 0%, rgba(140, 200, 240, .35), transparent 60%),
+      radial-gradient(700px 360px at 90% 100%, rgba(60, 130, 200, .25), transparent 60%),
+      #b5d9d3;
+    border-top: 1px solid var(--line);
+    border-bottom: 1px solid var(--line);
+    overflow: hidden;
+  }
+  .therapy::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: repeating-radial-gradient(circle at 100% 0%, transparent 0 38px, rgba(63, 180, 230, .05) 39px, transparent 40px);
+    pointer-events: none;
+  }
+  .therapy .wrap { position: relative; }
+  .note {
+    margin-top: 24px;
+    padding: 16px 20px;
+    border: 1px solid var(--line);
+    border-left: 2px solid var(--violet);
+    border-radius: 0 14px 14px 0;
+    background: rgba(15, 63, 122, .06);
+    color: #123f73;
+  }
+
+  .places { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
+  .place h3 { margin-top: 6px; }
+  .place a { color: var(--accent); font-weight: 580; text-decoration: none; border-bottom: 1px solid rgba(63, 180, 230,.35); }
+  .place a:hover { border-color: var(--accent); text-shadow: 0 0 10px rgba(63, 180, 230,.5); }
+
+  .book {
+    display: grid;
+    grid-template-columns: .85fr 1.15fr;
+    gap: 40px;
+    align-items: start;
+  }
+  form { display: grid; gap: 14px; }
+  label { font-size: .8rem; font-weight: 500; display: grid; gap: 7px; font-family: "JetBrains Mono", monospace; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); }
+  input, select, textarea {
+    font: inherit;
+    font-family: Outfit, sans-serif;
+    text-transform: none;
+    letter-spacing: 0;
+    font-size: 1rem;
+    padding: 13px 15px;
+    border-radius: 12px;
+    border: 1px solid var(--line);
+    background: #fff;
+    color: var(--ink);
+    width: 100%;
+    transition: border-color .2s, box-shadow .2s;
+  }
+  input:focus, select:focus, textarea:focus { outline: none; border-color: var(--accent); box-shadow: 0 0 0 3px rgba(63, 180, 230, .15), 0 0 20px -6px var(--cyan); }
+  select option { background: var(--bg-2); }
+  textarea { min-height: 110px; resize: vertical; }
+  ::placeholder { color: #8496ad; }
+  .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+  .form-ok {
+    display: none;
+    background: rgba(63, 180, 230, .08);
+    border: 1px solid var(--line-2);
+    color: var(--accent);
+    border-radius: 12px;
+    padding: 14px;
+  }
+  .legal { font-size: .8rem; color: #3d5675; }
+
+  footer {
+    position: relative;
+    background: #aed3cd;
+    color: var(--muted);
+    padding: 40px 0 30px;
+    font-size: .9rem;
+    border-top: 1px solid var(--line);
+  }
+  footer::before {
+    content: "";
+    position: absolute;
+    top: -1px; left: 0; right: 0;
+    height: 1px;
+    background: linear-gradient(90deg, transparent, var(--cyan), var(--violet), transparent);
+  }
+  footer a { color: var(--accent); }
+  .foot {
+    display: flex;
+    justify-content: space-between;
+    gap: 24px;
+    flex-wrap: wrap;
+  }
+
+  /* scroll reveal (only when JS is running) */
+  .js .reveal { opacity: 0; transform: translateY(22px); transition: opacity .8s ease, transform .8s cubic-bezier(.2,.7,.2,1); }
+  .js .reveal.in { opacity: 1; transform: none; }
+
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    .rings span { animation: none; opacity: .25; }
+    .rings span:nth-child(1) { transform: scale(2); }
+    .rings span:nth-child(2) { transform: scale(3.5); }
+    .rings span:nth-child(3) { transform: scale(5); }
+    .rings span:nth-child(4) { transform: scale(6.5); }
+    .js .reveal { opacity: 1; transform: none; transition: none; }
+    .btn, .card, .panel, .when article { transition: none; }
+  }
+
+  @media (max-width: 860px) {
+    .hero-grid, .split, .book, .places, .when-grid, .cards, .trust, .form-row {
+      grid-template-columns: 1fr;
+    }
+    .rings { right: -60%; top: 20%; width: 700px; height: 700px; opacity: .6; }
+    .trust div { border-right: 0; border-bottom: 1px solid var(--line); }
+    .trust div:last-child { border-bottom: 0; }
+    nav {
+      display: none;
+      position: absolute;
+      top: 74px;
+      left: 0;
+      right: 0;
+      background: rgba(255, 255, 255, .97);
+      backdrop-filter: blur(18px);
+      border-bottom: 1px solid var(--line);
+      padding: 14px 20px 20px;
+      flex-direction: column;
+      align-items: flex-start;
+    }
+    nav.open { display: flex; }
+    .nav-toggle { display: inline-flex; }
+    section { padding: 68px 0; }
+    .hero { padding: 48px 0 40px; }
+    .doctor img { width: 130px; height: 130px; }
+  }
+
+  /* ---- sky blue → deep navy, section by section ---- */
+  #medico   { background: linear-gradient(180deg, #74b9e6, #5eaade); }
+  #quando   { background: linear-gradient(180deg, #5eaade, #4b9bd6); }
+  #percorso { background: linear-gradient(180deg, #4b9bd6, #3a86c6); }
+  #onde     { background: linear-gradient(180deg, #3a86c6, #2f74b0); border: 0; }
+  #onde::before { display: none; }
+  #sedi     { background: linear-gradient(180deg, #2f74b0, #17457f); }
+  #prenota  { background: linear-gradient(180deg, #17457f, #0b2a55); }
+  footer    { background: linear-gradient(180deg, #0b2a55, #061733); color: #b9d3ec; border-top: 0; }
+  footer a  { color: #8fd3f7; }
+  #onde .section-head .muted { color: #0f2a4d; }
+  #onde .note { background: rgba(255,255,255,.9); color: #0f3f7a; }
+  /* text sitting directly on the dark blue */
+  #sedi .section-head h2, #prenota .book > div h2 { color: #fff; }
+  #sedi .section-head .muted, #prenota .book > div .muted { color: #d3e6f7; }
+  #sedi .section-head .eyebrow, #prenota .book > div .eyebrow { color: #9fdcfa; }
+  #prenota .book > div .btn-primary { box-shadow: 0 0 0 1px rgba(255,255,255,.35) inset, 0 10px 30px -8px rgba(0,0,0,.5); }
+
+  /* ---- clouds only ---- */
+  body::before { background: var(--bg); }
+  body::after { display: none; }
+  #medico, #quando { overflow: hidden; }
+  #medico > .wrap, #quando > .wrap { position: relative; z-index: 1; }
+  .clouds { position: absolute; inset: 0; overflow: hidden; pointer-events: none; z-index: 0; }
+  .cloud {
+    position: absolute;
+    left: 0;
+    width: var(--w);
+    height: calc(var(--w) * .3);
+    background: #fff;
+    border-radius: 999px;
+    opacity: var(--o, .85);
+    filter: blur(3px);
+    animation: drift var(--d, 120s) linear infinite;
+  }
+  .cloud::before, .cloud::after { content: ""; position: absolute; background: #fff; border-radius: 50%; }
+  .cloud::before { width: 46%; height: 150%; left: 14%; bottom: 25%; }
+  .cloud::after  { width: 32%; height: 110%; right: 16%; bottom: 30%; }
+  @keyframes drift {
+    from { transform: translateX(-45vw); }
+    to   { transform: translateX(110vw); }
+  }
+  @media (prefers-reduced-motion: reduce) { .cloud { animation-play-state: paused; } }
+
+  .btn-call {
+    margin: 14px 0 4px;
+    background: #fff;
+    color: #0f3f7a;
+    border-color: rgba(15, 63, 122, .25);
+    box-shadow: 0 10px 28px -10px rgba(8, 30, 60, .45);
+    font-size: 1.05rem;
+  }
+  .btn-call svg { color: #1a86c9; }
+  .btn-call { animation: callBlink 1.6s ease-in-out infinite; }
+  .btn-call:hover { animation-play-state: paused; }
+  @keyframes callBlink {
+    0%, 100% { background: #fff; color: #0f3f7a; box-shadow: 0 0 0 0 rgba(26, 134, 201, .55), 0 10px 28px -10px rgba(8, 30, 60, .45); }
+    50%      { background: #1a86c9; color: #fff; box-shadow: 0 0 0 12px rgba(26, 134, 201, 0), 0 10px 28px -10px rgba(8, 30, 60, .45); }
+  }
+  .btn-call svg { animation: callIcon 1.6s ease-in-out infinite; }
+  @keyframes callIcon { 0%, 100% { color: #1a86c9; } 50% { color: #fff; } }
+  @media (prefers-reduced-motion: reduce) { .btn-call, .btn-call svg { animation: none; } }
+  .btn-call:hover { transform: translateY(-1px); border-color: #1a86c9; box-shadow: 0 14px 34px -10px rgba(8, 30, 60, .55); }
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap bar">
+    <a class="brand" href="#inizio">
+      <strong>Dott. Attilio Guerani</strong>
+      <span>Urologo e andrologo · Roma</span>
+    </a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+    <nav id="menu">
+      <a href="#medico">Il medico</a>
+      <a href="#percorso">Percorso</a>
+      <a href="#onde">Onde d'urto</a>
+      <a href="#sedi">Sedi</a>
+      <a href="#prenota" class="btn btn-primary">Prenota una visita</a>
+    </nav>
+  </div>
+</header>
+
+<main id="inizio">
+  <section class="hero">
+    <div class="clouds" aria-hidden="true">
+      <i class="cloud" style="--w:340px;top:8%;--d:140s;animation-delay:-20s"></i>
+      <i class="cloud" style="--w:220px;top:34%;--d:110s;animation-delay:-70s;--o:.7"></i>
+      <i class="cloud" style="--w:420px;top:62%;--d:170s;animation-delay:-120s;--o:.8"></i>
+      <i class="cloud" style="--w:180px;top:20%;--d:95s;animation-delay:-50s;--o:.6"></i>
+      <i class="cloud" style="--w:280px;top:80%;--d:130s;animation-delay:-5s;--o:.65"></i>
+    </div>
+    <div class="wrap hero-grid">
+      <div>
+        <p class="eyebrow">Andrologia a Roma</p>
+        <h1>Disfunzione erettile: <span class="grad-text">una valutazione riservata</span>, con uno specialista.</h1>
+        <p class="lede">Il Dott. Attilio Guerani si occupa da decenni dei disturbi dell’erezione. In visita chiarisce la causa e indica il percorso adatto, comprese — solo quando sono clinicamente indicate — le onde d’urto a bassa intensità.</p>
+        <div class="doctor">
+          <img src="dott-guerani.jpg" alt="Il Dott. Attilio Guerani" width="170" height="170">
+          <div>
+            <strong>Dott. Attilio Guerani</strong>
+            <span>Urologo e andrologo · Roma</span>
+          </div>
+        </div>
+        <a class="btn btn-call" href="tel:+39063614941">
+          <svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>
+          Consulto telefonico gratuito
+        </a>
+        <div class="actions">
+          <a class="btn btn-primary" href="#prenota">Richiedi un appuntamento</a>
+          <a class="btn btn-ghost" href="#video">Ascolta il dottore</a>
+        </div>
+        <p class="fine">La visita è il primo passo. Nessun trattamento viene proposto prima di una valutazione urologica e andrologica.</p>
+      </div>
+      <figure class="video-card" id="video">
+        <div class="video-frame">
+          <iframe
+            src="https://www.youtube.com/embed/8ss2BFzgwNg?rel=0"
+            title="Il Dott. Attilio Guerani parla della terapia con onde d'urto a bassa intensità per la disfunzione erettile"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+            referrerpolicy="strict-origin-when-cross-origin"
+            allowfullscreen></iframe>
+        </div>
+        <figcaption>
+          Il Dott. Guerani, da Roma, spiega l’uso delle onde d’urto a bassa intensità nella disfunzione erettile.
+          Intervista <a href="https://medicina365.it/2021/11/28/dott-attilio-guerani-onde-durto-a-bassa-intensita-per-la-disfunzione-erettile/" target="_blank" rel="noopener">Medicina365</a>, 2021.
+        </figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <div class="trust" aria-label="Formazione e attività">
+    <div><strong>1978</strong><span>Laurea con lode in Medicina e Chirurgia, Sapienza di Roma</span></div>
+    <div><strong>1981</strong><span>Specializzazione in Urologia, Sapienza di Roma</span></div>
+    <div><strong>1989</strong><span>Specializzazione in Andrologia, Università di Pisa</span></div>
+    <div><strong>1982</strong><span>Socio della Società Italiana di Andrologia</span></div>
+  </div>
+
+  <section id="medico">
+    <div class="clouds" aria-hidden="true">
+      <i class="cloud" style="--w:300px;top:12%;--d:150s;animation-delay:-40s;--o:.55"></i>
+      <i class="cloud" style="--w:200px;top:65%;--d:120s;animation-delay:-90s;--o:.45"></i>
+    </div>
+    <div class="wrap split">
+      <div class="section-head">
+        <p class="eyebrow">Chi visita</p>
+        <h2>Uno specialista che segue diagnosi e terapia in prima persona.</h2>
+        <p class="muted">Le informazioni qui riportate provengono dal profilo pubblico del Dott. Guerani presso Ars Biomedica, MioDottore e l’Ordine dei Medici di Roma.</p>
+      </div>
+      <div class="panel">
+        <p>Si occupa delle patologie urologiche e andrologiche dell’apparato genitale maschile: disturbi della sessualità e della fertilità. Gestisce direttamente gli accertamenti e le terapie, mediche e chirurgiche.</p>
+        <p>Per la disfunzione erettile esegue in prima persona la terapia con onde d’urto a bassa intensità, anche in uomini già operati di prostatectomia radicale per tumore della prostata, quando il quadro clinico lo consente.</p>
+        <ul class="facts">
+          <li><b>Attività clinica e di ricerca</b> Dipartimento di Urologia della Sapienza, 1978–1990.</li>
+          <li><b>Consulente andrologo</b> Ospedale Fatebenefratelli all’Isola Tiberina, 1995–2008.</li>
+          <li><b>Oggi</b> Attività ambulatoriale a Roma, tra cui Ars Biomedica e il Poliambulatorio Clinica Guarnieri.</li>
+          <li><b>Iscrizione all’Ordine</b> Medici Chirurghi di Roma, posizione n. 25755.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="when" id="quando">
+    <div class="clouds" aria-hidden="true">
+      <i class="cloud" style="--w:300px;top:12%;--d:150s;animation-delay:-40s;--o:.55"></i>
+      <i class="cloud" style="--w:200px;top:65%;--d:120s;animation-delay:-90s;--o:.45"></i>
+    </div>
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">Quando ha senso una visita</p>
+        <h2>La disfunzione erettile è frequente. Rimandarla non la chiarisce.</h2>
+        <p class="muted">Può avere origine vascolare, ormonale, neurologica, farmacologica o psicologica. A volte segnala anche un rischio cardiovascolare o metabolico. Per questo la valutazione è medica, non un questionario online.</p>
+      </div>
+      <div class="when-grid">
+        <article>
+          <h3>Ha senso parlarne se</h3>
+          <p>l’erezione è meno affidabile da tempo, i farmaci orali non bastano o non sono tollerati, oppure il problema è comparso dopo un intervento alla prostata.</p>
+        </article>
+        <article>
+          <h3>In visita si definisce</h3>
+          <p>la causa più probabile, gli esami utili e se un percorso con onde d’urto, una terapia farmacologica o un altro trattamento sia appropriato per quel caso.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="percorso">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">Come si svolge</p>
+        <h2>Tre passi, senza scorciatoie.</h2>
+      </div>
+      <div class="cards">
+        <article class="card">
+          <div class="num">01</div>
+          <h3>Colloquio riservato</h3>
+          <p>Storia clinica, farmaci, abitudini e obiettivi. Lo studio è impostato sulla discrezione.</p>
+        </article>
+        <article class="card">
+          <div class="num">02</div>
+          <h3>Inquadramento</h3>
+          <p>Visita andrologica e, se servono, esami mirati. La terapia segue la diagnosi, non il contrario.</p>
+        </article>
+        <article class="card">
+          <div class="num">03</div>
+          <h3>Percorso indicato</h3>
+          <p>Proposta spiegata in modo chiaro, con i limiti reali del trattamento scelto e il controllo nel tempo.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="therapy" id="onde">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">Onde d’urto a bassa intensità</p>
+        <h2>Un’opzione non invasiva, solo dopo la selezione clinica.</h2>
+        <p class="muted">Il Dott. Guerani è tra gli specialisti italiani con maggiore esperienza su questa metodica, che esegue di persona. È ambulatoriale e non richiede un ricovero.</p>
+      </div>
+      <div class="cards">
+        <article class="card">
+          <h3>A cosa punta</h3>
+          <p>Nei casi di disfunzione erettile a componente vascolare, le onde d’urto a bassa intensità sono usate per agire sulla circolazione dei tessuti erettili.</p>
+        </article>
+        <article class="card">
+          <h3>Per chi si valuta</h3>
+          <p>Uomini con disturbo lieve o moderato, risposta incompleta ai farmaci, o un quadro in cui il medico ritiene utile un approccio non chirurgico.</p>
+        </article>
+        <article class="card">
+          <h3>Cosa non è</h3>
+          <p>Non è una promessa di risultato uguale per tutti. Età, diabete, circolazione e il resto del quadro clinico cambiano la risposta.</p>
+        </article>
+      </div>
+      <p class="note">Il medico non avvia il trattamento se la valutazione non lo rende appropriato. I risultati variano da persona a persona e vengono discussi in visita.</p>
+    </div>
+  </section>
+
+  <section id="sedi">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">Dove riceve</p>
+        <h2>Due studi a Roma.</h2>
+        <p class="muted">Sedi e recapiti pubblicati per le prenotazioni. Conviene confermare giorno e orario direttamente con la struttura.</p>
+      </div>
+      <div class="places">
+        <article class="panel place">
+          <p class="eyebrow">Ars Biomedica</p>
+          <h3>Via Luigi Bodio, 58</h3>
+          <p>Roma</p>
+          <p><a href="tel:+39063614941">06 361 4941</a></p>
+          <p><a href="https://www.google.com/maps/search/?api=1&query=Via+Luigi+Bodio+58+Roma" target="_blank" rel="noopener">Apri la mappa</a></p>
+        </article>
+        <article class="panel place">
+          <p class="eyebrow">Poliambulatorio Clinica Guarnieri</p>
+          <h3>Via Domenico Panaroli, 52</h3>
+          <p>Roma</p>
+          <p><a href="tel:+3906245995">06 245 995</a></p>
+          <p><a href="https://www.google.com/maps/search/?api=1&query=Via+Domenico+Panaroli+52+Roma" target="_blank" rel="noopener">Apri la mappa</a></p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="prenota">
+    <div class="wrap book">
+      <div>
+        <p class="eyebrow">Appuntamento</p>
+        <h2>Prenota una visita con discrezione.</h2>
+        <p class="muted">Il modo più diretto è telefonare allo studio. Il modulo prepara un’email con i dati inseriti: non salva nulla su un server.</p>
+        <p><a class="btn btn-primary" href="tel:+39063614941">Chiama Ars Biomedica</a></p>
+      </div>
+      <form class="panel" id="richiesta" action="mailto:dr.attilioguerani@gmail.com" method="post" enctype="text/plain">
+        <div class="form-row">
+          <label>Nome
+            <input name="nome" required autocomplete="name">
+          </label>
+          <label>Telefono
+            <input name="telefono" type="tel" required autocomplete="tel">
+          </label>
+        </div>
+        <label>Email
+          <input name="email" type="email" required autocomplete="email">
+        </label>
+        <label>Sede preferita
+          <select name="sede">
+            <option>Ars Biomedica — Via Luigi Bodio 58</option>
+            <option>Clinica Guarnieri — Via Domenico Panaroli 52</option>
+            <option>Indifferente</option>
+          </select>
+        </label>
+        <label>Note (facoltative)
+          <textarea name="note" placeholder="Fascia oraria preferita. Nessun obbligo di descrivere il problema."></textarea>
+        </label>
+        <button class="btn btn-primary" type="submit">Prepara la richiesta</button>
+        <p class="form-ok" id="ok" role="status">Si apre il programma di posta con il messaggio pronto. Se non si apre, chiama lo studio al 06 361 4941.</p>
+        <p class="legal">Inviando la richiesta accetti che nome e recapito siano usati solo per ricontattarti sull’appuntamento. Questo sito non sostituisce una visita medica. Email pubblica indicata dal medico nelle interviste Medicina365: dr.attilioguerani@gmail.com.</p>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <p>Dott. Attilio Guerani · Urologo e andrologo · Roma<br>Iscritto all’Ordine dei Medici di Roma, n. 25755.</p>
+    <p>Contenuti informativi sulla disfunzione erettile. Non costituiscono una diagnosi e non promettono un esito. Ogni indicazione terapeutica è definita solo dopo la visita.<br>
+    Fonti: <a href="https://www.arsbiomedica.it/medici/dott-attilio-guerani/">Ars Biomedica</a> · <a href="https://www.miodottore.it/profilo/attilio-guerani">MioDottore</a></p>
+  </div>
+</footer>
+<script>
+  const toggle = document.querySelector(".nav-toggle");
+  const menu = document.querySelector("#menu");
+  toggle.addEventListener("click", () => {
+    const open = menu.classList.toggle("open");
+    toggle.setAttribute("aria-expanded", open ? "true" : "false");
+  });
+  menu.querySelectorAll("a").forEach((link) => {
+    link.addEventListener("click", () => {
+      menu.classList.remove("open");
+      toggle.setAttribute("aria-expanded", "false");
+    });
+  });
+  document.querySelector("#richiesta").addEventListener("submit", () => {
+    document.querySelector("#ok").style.display = "block";
+  });
+  const revealItems = document.querySelectorAll(".section-head, .card, .panel, .when article, .trust, .video-card, .note");
+  if ("IntersectionObserver" in window) {
+    const io = new IntersectionObserver((entries) => {
+      entries.forEach((e) => { if (e.isIntersecting) { e.target.classList.add("in"); io.unobserve(e.target); } });
+    }, { threshold: .12, rootMargin: "0px 0px -40px 0px" });
+    revealItems.forEach((el, i) => {
+      el.classList.add("reveal");
+      el.style.transitionDelay = (i % 3) * 80 + "ms";
+      io.observe(el);
+    });
+  }
+</script>
+</body>
+</html>
